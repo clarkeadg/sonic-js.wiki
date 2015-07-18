@@ -1,4 +1,4 @@
-Welcome to the sonic-js wiki!
+Welcome to the Sonic JS Wiki!
 
 This is a port of Sonic the Hedgehog written in Javascript for Html5.
 
