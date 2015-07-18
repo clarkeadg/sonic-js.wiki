@@ -2,16 +2,16 @@ Welcome to the sonic-js wiki!
 
 This is a port of Sonic the Hedgehog written in Javascript for Html5.
 
-Game Engine - Impact JS
-http://impactjs.com/
+Made with Impact JS
+- http://impactjs.com/
 
-Thanks to Open Sonic.
-http://opensnc.sourceforge.net/home/index.php
+Thanks to the C clone - Open Sonic.
+- http://opensnc.sourceforge.net/home/index.php
 
 And all the info at Sonic Retro!
 - Sonic Slopes & Loop de Loops http://info.sonicretro.org/SPG:Solid_Tiles
 - Sonic Pysics http://info.sonicretro.org/Sonic_Physics_Guide http://opensnc.sourceforge.net/home/index.php
 
-And of Course SEGA!!!
-http://www.sega.com/
+And SEGA!!!
+- http://www.sega.com/
 
